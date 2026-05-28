@@ -1,1 +1,1 @@
-This a basic keylogger that saved every key into a file called log.txt
+This a basic keylogger that saved every key pressed into a file called log.txt
